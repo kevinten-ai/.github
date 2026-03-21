@@ -21,6 +21,8 @@ AI infrastructure and tooling — from MCP servers and multi-agent systems to Ch
 | [mcp-image-gen](https://github.com/kevinten-ai/mcp-image-gen) | AI Image Generation MCP Server (Google Gemini) | Python · FastMCP |
 | [mcp-http-proxy](https://github.com/kevinten-ai/mcp-http-proxy) | Enterprise HTTP Proxy for MCP Tools | Java · Spring Boot 3.3 |
 | [ai-coding-mcp](https://github.com/kevinten-ai/ai-coding-mcp) | AI Programming Assistant MCP — Code Analysis, Generation, Review | Python · FastMCP |
+| [mcp-ffmpeg](https://github.com/kevinten-ai/mcp-ffmpeg) | FFmpeg Video/Audio Editing Tools via MCP, 30+ Tools | Python · FastMCP |
+| [mcp-content-styles](https://github.com/kevinten-ai/mcp-content-styles) | Platform-specific Content Creation MCP Server | Python · FastMCP |
 
 ## Multi-Agent Frameworks
 
@@ -40,11 +42,14 @@ AI infrastructure and tooling — from MCP servers and multi-agent systems to Ch
 | [ai-codereview-web](https://github.com/kevinten-ai/ai-codereview-web) | Code Review Web Platform | Web |
 | [ai-chat-chrome](https://github.com/kevinten-ai/ai-chat-chrome) | Floating AI Chat Chrome Extension (OpenAI / Claude / DeepSeek) | Chrome MV3 |
 | [ai-chat-cr-chrome](https://github.com/kevinten-ai/ai-chat-cr-chrome) | GitHub PR Auto-Analysis Chrome Extension | Chrome MV3 |
+| [browser-use-hotel](https://github.com/kevinten-ai/browser-use-hotel) | Browser-Use AI Agent for Hotel Scenarios · [Demo](https://hotel.rxcloud.group) | Python · Browser-Use |
+| [mini-deepresearch-agent](https://github.com/kevinten-ai/mini-deepresearch-agent) | Mini Deep Research Agent · [Demo](https://deepresearch.rxcloud.group) | Python |
 
 ## AI Infrastructure
 
 | Project | Description | Stack |
 |:---|:---|:---|
+| [rag-learning-platform](https://github.com/kevinten-ai/rag-learning-platform) | RAG Retrieval-Augmented Generation Learning Platform · [Demo](https://rag.rxcloud.group) | Python |
 | [ai-rag-pipeline](https://github.com/kevinten-ai/ai-rag-pipeline) | Enterprise Document → RAG Knowledge Base Pipeline (Feishu → MongoDB/ES) | Python · OpenAI |
 | [ai-archi-analyzer](https://github.com/kevinten-ai/ai-archi-analyzer) | LLM-powered System Architecture Analysis & Topology Generation | Python · FastAPI |
 | [ai-dify-dsl](https://github.com/kevinten-ai/ai-dify-dsl) | Dify Workflow DSL Collection | Dify |
@@ -55,6 +60,7 @@ AI infrastructure and tooling — from MCP servers and multi-agent systems to Ch
 | Project | Description | Link |
 |:---|:---|:---:|
 | [Compiling-the-Dao](https://github.com/kevinten-ai/Compiling-the-Dao) | 编神纪 — AI Fantasy Novel, Programmer Cultivation · Heavenly Dao Source Code | [Fanqie](https://fanqienovel.com/page/7610459214112115736) |
+| [2077-daily](https://github.com/kevinten-ai/2077-daily) | 2077 Daily — Dispatches from the Future News Community | [GitHub](https://github.com/kevinten-ai/2077-daily) |
 
 <details>
 <summary><b>Legacy Architecture Projects</b></summary>
