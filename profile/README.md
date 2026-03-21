@@ -60,7 +60,7 @@ AI infrastructure and tooling — from MCP servers and multi-agent systems to Ch
 | Project | Description | Link |
 |:---|:---|:---:|
 | [Compiling-the-Dao](https://github.com/kevinten-ai/Compiling-the-Dao) | 编神纪 — AI Fantasy Novel, Programmer Cultivation · Heavenly Dao Source Code | [Fanqie](https://fanqienovel.com/page/7610459214112115736) |
-| [2077-daily](https://github.com/kevinten-ai/2077-daily) | 2077 Daily — Dispatches from the Future News Community | [GitHub](https://github.com/kevinten-ai/2077-daily) |
+| [2077-daily](https://github.com/kevinten-ai/2077-daily) | 2077 Daily — Dispatches from the Future News Community | [🔗 Website](https://2077.rxcloud.group) |
 
 <details>
 <summary><b>Legacy Architecture Projects</b></summary>
